@@ -1,0 +1,1 @@
+{"name":"neuru","private":true,"type":"module","scripts":{"bot":"node tools/bot.js"}}
